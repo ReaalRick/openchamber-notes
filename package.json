@@ -1,0 +1,71 @@
+{
+  "name": "@reaalrick/openchamber-notes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Notes for OpenChamber: UI note cards, a Notes panel, sidebar marks and AI tools with branch and per-note permissions.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ReaalRick/openchamber-notes.git"
+  },
+  "keywords": [
+    "openchamber",
+    "extension",
+    "notes",
+    "opencode"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@openchamber/sdk": "^2.11.0",
+    "esbuild": "^0.25.10"
+  },
+  "openchamber": {
+    "apiVersion": 1,
+    "id": "notes",
+    "name": "Notes",
+    "icon": "sticky-note-line",
+    "engines": {
+      "openchamber": ">=2.11.0"
+    },
+    "contributes": {
+      "panel": {
+        "entry": "panel/index.html"
+      },
+      "service": {
+        "entry": "service/main.js",
+        "runtime": "host",
+        "keepRunning": true
+      },
+      "marks": true,
+      "actions": [
+        {
+          "id": "open-notes",
+          "label": "Заметки",
+          "icon": "sticky-note-line",
+          "where": "session",
+          "mode": "open"
+        }
+      ],
+      "instructions": true,
+      "blocks": [
+        {
+          "name": "NoteCard",
+          "description": "A note card; its top-right button saves the note into the user's Notes",
+          "args": [
+            "title",
+            "text",
+            "tags",
+            "scope",
+            "locked"
+          ],
+          "entry": "blocks/note.html",
+          "height": 180
+        }
+      ],
+      "opencodePlugin": "plugin"
+    }
+  }
+}
