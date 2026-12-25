@@ -213,6 +213,13 @@ npm run build
 
 ---
 
+## Авторы
+
+- [ReaalRick](https://github.com/ReaalRick)
+- [OpenChamber](https://github.com/openchamber)
+
+---
+
 ## Лицензия
 
-[MIT](LICENSE) © 2026 ReaalRick
+[MIT](LICENSE) © 2026 ReaalRick, OpenChamber
