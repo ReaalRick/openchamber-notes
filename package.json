@@ -5,13 +5,6 @@
   "type": "module",
   "description": "Notes for OpenChamber: UI note cards, a Notes panel, sidebar marks and AI tools with branch and per-note permissions.",
   "license": "MIT",
-  "author": "ReaalRick",
-  "contributors": [
-    {
-      "name": "OpenChamber",
-      "url": "https://github.com/openchamber"
-    }
-  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ReaalRick/openchamber-notes.git"
